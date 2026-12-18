@@ -6,6 +6,15 @@ Joshua Lilly’s public portfolio, published at https://zorgoball.github.io/zorg
 
 Serve this directory with a static HTTP server (for example, `python -m http.server 8765`) and open http://localhost:8765. There are no package dependencies or build steps.
 
+## Pages
+
+- `/` home: apps, Rome sampler quiz, music, credits, about
+- `/apps/rome/`, `/apps/greatest-generation/`, `/apps/ask-euterpe/`: one search-friendly page per app (JSON-LD, FAQ, Open Graph card)
+- `/privacy/`: privacy policy for the site and the apps
+- `404.html`, `sitemap.xml`, `site.webmanifest`
+
+Prices and ratings are typed into the pages from the U.S. App Store as checked on December 18, 2026 (Rome $2.99, The Greatest Generation $2.99, Ask Euterpe free, bundle $3.99; all 5.0). Update them when they change. The App Store badges load Apple's official artwork from tools.applemarketingtools.com and fall back to a plain text button.
+
 ## Experience
 
 - Laser Pup opening exhibit: muted H.264 loop, extracted poster, pause control, offscreen pause, and reduced-motion support.
@@ -13,7 +22,10 @@ Serve this directory with a static HTTP server (for example, `python -m http.ser
 - Original practice prompts inspired by the purpose of Ask Euterpe; these are website prompts, not a claim to reproduce the app’s prompt library.
 - Music previews: one audio player, explicit play controls, no autoplay, and playback-error fallbacks.
 - Subtle pointer-responsive video and album artwork.
-- Responsive layouts, semantic navigation, keyboard focus, and a skip link.
+- Responsive layouts, sticky header with a mobile menu, semantic navigation, keyboard focus, and a skip link.
+- Self-hosted fonts (Inter Tight, Instrument Serif, JetBrains Mono; SIL Open Font License), WebP images, lazy loading, no trackers.
+- Scroll reveals, marquee, scroll progress bar and cross-page view transitions, all off under reduced motion.
+- Rome art and the Rome app icon in `assets/img/` were taken from the owner's own App Store ad videos.
 
 ## Assets and sources
 
